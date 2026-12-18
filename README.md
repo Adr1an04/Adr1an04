@@ -1,32 +1,17 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=f7f7f7&height=150&section=header&text=Adrian%20Osorio%20(^_^)&fontSize=42&fontColor=0d1117" />
-
-<p align="center">
-  UCF · president @ Knight Hacks
+<p>
+  <a href="https://www.adrianosor.io/photography">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still.png">
+      <img src="./assets/roll.svg" width="100%" alt="Adrian Osorio (^_^) — my mountain, Golden Gate Bridge and sunset photos in pixel art. Open the gallery.">
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Adr1an04&style=flat&color=0d1117&label=views" />
-</p>
+i’m adrian, a student at **UCF** in orlando. i like working on AI infrastructure and taking [photos](https://www.adrianosor.io/photography). i [pixelated three of my shots](./tools/develop.mjs) for the banner.
 
-<p align="center">
-  Orlando · contact@adrianosor.io · <a href="https://www.adrianosor.io">adrianosor.io</a> · <a href="https://linkedin.com/in/adrianosoriob">linkedin</a>
-</p>
+**prev. president & dev @ [Knight Hacks](https://github.com/KnightHacks)**<br>
+i helped build [Forge](https://github.com/KnightHacks/forge), the open-source platform we used to run our hackathons and events.
 
----
+i interned at **Visa** in systems engineering and twice at **BNY** in software engineering. at **UCF**, i worked on brain-computer interfaces using EEG and machine learning.
 
-## about me
-
-- student at the University of Central Florida
-- president of Knight Hacks
-- prev. systems engineer intern @ Visa and 2x software engineer intern @ BNY
-- prev. BCI researcher @ UCF working with EEG + ML
-
-## projects
-
-- **Knight Hacks Forge** open source hackathon and event platform, monorepo for Knight Hacks
-
-## connect
-
-- website: [adrianosor.io](https://www.adrianosor.io)
-- linkedin: [in/adrianosoriob](https://linkedin.com/in/adrianosoriob)
-- email: [contact@adrianosor.io](mailto:contact@adrianosor.io)
+[adrianosor.io](https://www.adrianosor.io) &nbsp;·&nbsp; [linkedin](https://linkedin.com/in/adrianosoriob) &nbsp;·&nbsp; [email](mailto:contact@adrianosor.io)
